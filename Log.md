@@ -40,5 +40,5 @@
 * Olya arrived at 5:40pm
 * Simran arrived at 5:50pm due to Zoom issues
 * Olya and Simran completed research on competition and brainstorming.
-* Business Concept draft completed.
+* Business Concept draft completed by all members.
 # October 4th, 2021
