@@ -42,3 +42,9 @@
 * Olya and Simran completed research on competition and brainstorming.
 * Business Concept draft completed by all members.
 # October 4th, 2021
+* Meeting began at 5:30pm
+* Meeting was 50 minutes long
+* Christian, Simran, and Olya were all present and on time for the start of the meeting
+* Brainstorming task for added functionality, name of gym delegated to all members.
+* Task of individual logo design and wireframes started. Each member will present their sample designs to be voted on by October 11th.
+* Will complete Parts 1 and 2 of the Software Requirements, as a draft, after completing the brainstorming.
