@@ -57,3 +57,17 @@
 * Gym will be called the ChrisOlySim Gym, or COS Gym.
 * Simran went above and beyond and contributed to the Requirements Rough Draft on top of the research assignment.
 * Rough draft of Requirements document completed by all members at meeting.
+# October 11th, 2021
+* First Meeting adjourned due to holiday
+* Logos designed by each member. Will be voted on Tuesday
+# October 12th, 2021
+* Meeting began at 6:00pm at Olya's request
+* Meeting was 2 hours long
+* Christian, Simran, and Olya were all present and on time for the start of the meeting
+* All members presented their version of the logo
+* Olya's logo was ultimately chosen
+* Another meeting requested by Simran
+* Simran volunteered to do the wireframe as a sketch
+* Olya volunteered to work on the prototype
+* Will work on final copy of requirements document after prototype and wireframe are completed
+* Goal will be to call second meeting at 6:00pm on either Wednesday or Thursday, depending on when wireframe and prototype are completed
