@@ -64,10 +64,24 @@
 * Meeting began at 6:00pm at Olya's request
 * Meeting was 2 hours long
 * Christian, Simran, and Olya were all present and on time for the start of the meeting
-* All members presented their version of the logo
+* Al
+l members presented their version of the logo
 * Olya's logo was ultimately chosen
 * Another meeting requested by Simran
 * Simran volunteered to do the wireframe as a sketch
 * Olya volunteered to work on the prototype
 * Will work on final copy of requirements document after prototype and wireframe are completed
-* Goal will be to call second meeting at 6:00pm on either Wednesday or Thursday, depending on when wireframe and prototype are completed
+* Goal will be to call second meeting at 6:00pm on either Wednesday, Thursday, or Friday, depending on when wireframe and prototype are completed.
+# October 15th, 2021
+* Meeting began at 2:30pm at Olya and Simran's request
+* Olya arrived at 2:35pm
+* Simran arrived at 2:45pm
+* Wireframes completed
+* Olya completed mobile version of low fidelity wireframes
+* Simran completed desktop version of low fidelity wireframes
+* Mobile and Desktop version of prototype in progress and near complete
+* Christian reminded Olya and Simran to limit animations on prototypes while in progress
+* Announced extension on hard deadline of Requirements Document, Wireframes, Prototype and Logo
+* Will extend deadline to complete prototype to Tuesday, October 19th, 2021
+
+
