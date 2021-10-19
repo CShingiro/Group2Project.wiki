@@ -74,6 +74,7 @@ l members presented their version of the logo
 * Goal will be to call second meeting at 6:00pm on either Wednesday, Thursday, or Friday, depending on when wireframe and prototype are completed.
 # October 15th, 2021
 * Meeting began at 2:30pm at Olya and Simran's request
+* Meeting was 1 hour long
 * Olya arrived at 2:35pm
 * Simran arrived at 2:45pm
 * Wireframes completed
@@ -83,5 +84,10 @@ l members presented their version of the logo
 * Christian reminded Olya and Simran to limit animations on prototypes while in progress
 * Announced extension on hard deadline of Requirements Document, Wireframes, Prototype and Logo
 * Will extend deadline to complete prototype to Tuesday, October 19th, 2021
-
+# October 19th, 2021
+* Meeting began at 6pm
+* Meeting was 30 minutes long
+* Prototypes completed by Simran and Olya
+* After feedback provided by Christian, will work on About page content consistency
+* Expected to have screenshots of prototype pages for both mobile and desktop, along with the logo submitted to the group chat later this evening.
 
