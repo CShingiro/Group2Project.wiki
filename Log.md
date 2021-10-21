@@ -90,4 +90,7 @@ l members presented their version of the logo
 * Prototypes completed by Simran and Olya
 * After feedback provided by Christian, will work on About page content consistency
 * Expected to have screenshots of prototype pages for both mobile and desktop, along with the logo submitted to the group chat later this evening.
-
+# October 21st, 2021
+* Meeting called at Olya's request
+* Meeting began at 6pm
+* 
