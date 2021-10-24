@@ -97,3 +97,4 @@ l members presented their version of the logo
 * Olya arrived at 6:05pm
 * After intense discussion on how to handle registration, ultimately it was decided to allow free registration as a promotional tactic
 * Simran and Olya agreed to make final adjustments to the wireframes
+* Further discussions on group chat will concern whether to add a third weekly meeting to improve our work pace
