@@ -93,4 +93,7 @@ l members presented their version of the logo
 # October 21st, 2021
 * Meeting called at Olya's request
 * Meeting began at 6pm
-* 
+* Christian and Simran were present and on time for the meeting
+* Olya arrived at 6:05pm
+* After intense discussion on how to handle registration, ultimately it was decided to allow free registration as a promotional tactic
+* Simran and Olya agreed to make final adjustments to the wireframes
