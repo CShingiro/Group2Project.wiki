@@ -93,6 +93,7 @@ l members presented their version of the logo
 # October 21st, 2021
 * Meeting called at Olya's request
 * Meeting began at 6pm
+* Meeting lasted for 1 hour and 30 minutes
 * Christian and Simran were present and on time for the meeting
 * Olya arrived at 6:05pm
 * After intense discussion on how to handle registration, ultimately it was decided to allow free registration as a promotional tactic
@@ -101,6 +102,7 @@ l members presented their version of the logo
 # October 26th, 2021
 * Meeting adjourned from October 25th, 2021 date at Olya's request
 * Meeting began at 6pm
+* Meeting was 1 hour and 10 minutes long
 * Olya and Simran both arrived at 6:05pm
 * Christian will elect to take responsibility for the Testing Plan
 * Olya and Simran will review the testing plan and make judgments on the plan in the next meeting
