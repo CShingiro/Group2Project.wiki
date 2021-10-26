@@ -108,7 +108,9 @@ l members presented their version of the logo
 * Ground rules for development
   - All unique styling for similar tags must include a unique class or id
   - All commits must be reported in the group chat
-  - All members will have the right to request a collaborative meeting, either as an emergency meeting, or as a replacement to the regularly scheduled meetings on general updates.
+  - All members will have the right to
+  - All pages should not be within a folder
+  - All html, once finished, and upon determination that php is necessary, will be transferred over to the php page
 * Initial HTML, CSS, and Javascript will be set to be completed on November 16th, 2021
 * Christian will be assigned the Online Training Video Page, the Checkout Page, and the Schedule Page
 * Olya will be assigned the Home page, the Contact page, and the Shop page
