@@ -98,3 +98,18 @@ l members presented their version of the logo
 * After intense discussion on how to handle registration, ultimately it was decided to allow free registration as a promotional tactic
 * Simran and Olya agreed to make final adjustments to the wireframes
 * Further discussions on group chat will concern whether to add a third weekly meeting to improve our work pace
+# October 26th, 2021
+* Meeting adjourned from October 25th, 2021 date at Olya's request
+* Meeting began at 6pm
+* Olya and Simran both arrived at 6:05pm
+* Christian will elect to take responsibility for the Testing Plan
+* Olya and Simran will review the testing plan and make judgments on the plan in the next meeting
+* Olya will complete the Home page and do the necessary CSS styling for that page on the website's shared css page
+* Ground rules for development
+  - All unique styling for similar tags must include a unique class or id
+  - All commits must be reported in the group chat
+  - All members will have the right to request a collaborative meeting, either as an emergency meeting, or as a replacement to the regularly scheduled meetings on general updates.
+* Initial HTML, CSS, and Javascript will be set to be completed on November 16th, 2021
+* Christian will be assigned the Online Training Video Page, the Checkout Page, and the Schedule Page
+* Olya will be assigned the Home page, the Contact page, and the Shop page
+* Simran will be assigned the About Page, the Login Page, and the Registration Page
