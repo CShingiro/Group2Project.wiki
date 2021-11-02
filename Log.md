@@ -119,7 +119,8 @@ l members presented their version of the logo
 * Simran will be assigned the About Page, the Login Page, and the Registration Page
 # November 2nd, 2021
 * Meeting began at 6pm
-* Christian and Olya Datsenko were present and on time
+* Meeting was 50 minutes long
+* Christian and Olya Datsenko were present and on time for the meeting
 * Simran arrived at 6:03 pm
 * Unanimous decision to use GitHub instead of WordPress for the site
 * Unanimous decision to work with current testing plan drafted by Christian
