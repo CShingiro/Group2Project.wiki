@@ -117,3 +117,13 @@ l members presented their version of the logo
 * Christian will be assigned the Online Training Video Page, the Checkout Page, and the Schedule Page
 * Olya will be assigned the Home page, the Contact page, and the Shop page
 * Simran will be assigned the About Page, the Login Page, and the Registration Page
+# November 2nd, 2021
+* Meeting began at 6pm
+* Christian and Olya Datsenko were present and on time
+* Simran arrived at 6:03 pm
+* Unanimous decision to use GitHub instead of WordPress for the site
+* Unanimous decision to work with current testing plan drafted by Christian
+* Olya Datsenko had completed the necessary css backbone and the home page for us to complete the rest of the pages
+* She also went above and beyond to make working versions of three out of the nine pages for the site
+* She expects to complete the contact page on the weekend, then submit to the github
+* Can expect to complete all desktop versions of the site by the end of next week, which will be drastically ahead of schedule
