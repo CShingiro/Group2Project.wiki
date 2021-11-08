@@ -134,6 +134,7 @@ l members presented their version of the logo
 * Christian and Olya were present and on time for the meeting
 * Simran was absent
 * Olya has submitted the pages she was responsible for on to the GitHub
+* Christian will rearrange pages accordingly, then push those changes
 * Discussed further development plans
   - Will expect remaining pages to be completed (HTML/Javascript) relatively quickly
   - Will delegate php and database work based on previously assigned pages
