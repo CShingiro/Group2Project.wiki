@@ -128,3 +128,15 @@ l members presented their version of the logo
 * She also went above and beyond to make working versions of three out of the nine pages for the site
 * She expects to complete the contact page on the weekend, then submit to the github
 * Can expect to complete all desktop versions of the site by the end of next week, which will be drastically ahead of schedule
+# November 8th, 2021
+* Meeting began at 6pm
+* Meeting was 30 minutes long
+* Christian and Olya were present and on time for the meeting
+* Simran was absent
+* Olya has submitted the pages she was responsible for on to the GitHub
+* Discussed further development plans
+  - Will expect remaining pages to be completed (HTML/Javascript) relatively quickly
+  - Will delegate php and database work based on previously assigned pages
+  - Olya will complete mobile and tablet version of her assigned pages using Bootstrap
+* Olya expressed concern regarding Simran's absence
+* Both Christian and Olya expect Simran to begin working on her assigned pages relatively soon
