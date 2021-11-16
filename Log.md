@@ -141,3 +141,12 @@ l members presented their version of the logo
   - Olya will complete mobile and tablet version of her assigned pages using Bootstrap
 * Olya expressed concern regarding Simran's absence
 * Both Christian and Olya expect Simran to begin working on her assigned pages relatively soon
+# November 16th, 2021
+* Meeting began at 6pm
+* Meeting was 30 minutes long
+* Christian, Olya, and Simran were all present and on time for the meeting
+* Olya wanted to inquire about responsive design
+* Christian elected to look into the bootstrap application and how to make use of it for responsive design purposes
+* Simran noted issues with uploading her completed pages to GitHub
+* Christian instructed her on the necessary steps for adding herself as a contributor to the repository
+* Remaining tasks are to work on the checkout page, the responsive design for all pages, and the php and database
