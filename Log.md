@@ -149,4 +149,13 @@ l members presented their version of the logo
 * Christian elected to look into the bootstrap application and how to make use of it for responsive design purposes
 * Simran noted issues with uploading her completed pages to GitHub
 * Christian instructed her on the necessary steps for adding herself as a contributor to the repository
-* Remaining tasks are to work on the checkout page, the responsive design for all pages, and the php and database
+* Remaining tasks are to work on the checkout page, the responsive design for all pages, and the php and database4
+# November 18th, 2021 (Collaborative Meeting)
+* Collaborative meeting called at Christian's request
+* Meeting began at 6pm
+* Meeting was 1 hour and 20 minutes long
+* Christian, Olya, and Simran were all present and on time for the meeting
+* Q & A on database and php integration
+* Made changes to include contact information in the database
+* Made edits to page to link login and registration
+* Pages nearly complete
