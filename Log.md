@@ -159,3 +159,11 @@ l members presented their version of the logo
 * Made changes to include contact information in the database
 * Made edits to page to link login and registration
 * Pages nearly complete
+# November 24th, 2021
+* Meeting began at 6pm
+* Meeting was 1 hour and 50 minutes long
+* Brief conversation on remaining pages
+* Discovered that an extra html page would be necessary
+* Contact page completed 
+* Christian will work on dynamic page for checkout
+* Simran will work on login and registration
