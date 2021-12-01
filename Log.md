@@ -162,8 +162,17 @@ l members presented their version of the logo
 # November 24th, 2021
 * Meeting began at 6pm
 * Meeting was 1 hour and 50 minutes long
+* Christian, Simran, and Olya were all present and on-time for the meeting.
 * Brief conversation on remaining pages
 * Discovered that an extra html page would be necessary
 * Contact page completed 
 * Christian will work on dynamic page for checkout
 * Simran will work on login and registration
+# November 30th, 2021
+* Meeting began at 6pm
+* Meeting was 35 minutes long
+* Christian and Olya were present and on-time for the meeting
+* Simran arrived at 6:05 pm due to illness.
+* In considering Simran's illness, meeting was kept brief.
+* Outline to begin testing on Monday
+* Will conduct a collaborative meeting tomorrow to wrap up mobile design.
