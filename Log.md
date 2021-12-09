@@ -176,3 +176,14 @@ l members presented their version of the logo
 * In considering Simran's illness, meeting was kept brief.
 * Outline to begin testing on Monday
 * Will conduct a collaborative meeting tomorrow to wrap up mobile design.
+#December 7th, 2021
+* Meeting began at 5pm, per Simran's request
+* Meeting was 1 hour long
+* Christian and Olya were present and on time for the meeting
+* Simran arrived at 5:08pm
+* Testing phase officially began
+* Errors with Bootstrap and PHP Database access discovered
+* Errors with original styling also discovered
+* Christian took on the responsibility of fixing the aforementioned errors
+* Plans made to begin work on Final report and final presentation
+* Final meeting on Project scheduled to be held on December 9th, 2021 at 4pm
